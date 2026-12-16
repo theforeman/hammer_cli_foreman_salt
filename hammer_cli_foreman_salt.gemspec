@@ -19,7 +19,7 @@ Gem::Specification.new do |s|
   s.extra_rdoc_files = Dir['README*']
   s.require_paths = ['lib']
 
-  s.required_ruby_version = '>= 2.5'
+  s.required_ruby_version = '>= 3.0'
 
   s.add_dependency 'hammer_cli_foreman', '>= 2.0.0', '< 6.0.0'
   s.add_development_dependency 'theforeman-rubocop', '~> 0.1.0'

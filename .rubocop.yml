@@ -2,4 +2,7 @@
 inherit_gem:
   theforeman-rubocop:
     - strict.yml
+
+AllCops:
+  TargetRubyVersion: 3.0
 ...
